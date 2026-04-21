@@ -351,13 +351,13 @@ footer { background:var(--charcoal); border-top:1px solid var(--iron); padding:7
 <!-- NAVBAR -->
 <nav id="navbar">
   <div class="nav-inner">
-    <div class="nav-logo" onclick="scrollTo('home')">D-<span>Constructions</span></div>
+    <div class="nav-logo" onclick="scrollToSection('home')">D-<span>Constructions</span></div>
     <ul class="nav-links" id="navLinks">
-      <li><button class="nav-link active" onclick="scrollTo('home')">Home</button></li>
-      <li><button class="nav-link" onclick="scrollTo('about')">About</button></li>
-      <li><button class="nav-link" onclick="scrollTo('services')">Services</button></li>
-      <li><button class="nav-link" onclick="scrollTo('projects')">Projects</button></li>
-      <li><button class="nav-link" onclick="scrollTo('contact')">Contact</button></li>
+      <li><button class="nav-link active" onclick="scrollToSection('home')">Home</button></li>
+      <li><button class="nav-link" onclick="scrollToSection('about')">About</button></li>
+      <li><button class="nav-link" onclick="scrollToSection('services')">Services</button></li>
+      <li><button class="nav-link" onclick="scrollToSection('projects')">Projects</button></li>
+      <li><button class="nav-link" onclick="scrollToSection('contact')">Contact</button></li>
     </ul>
     <button class="nav-burger" id="burger" onclick="toggleMenu()" aria-label="Menu">
       <span></span><span></span><span></span>
@@ -367,11 +367,11 @@ footer { background:var(--charcoal); border-top:1px solid var(--iron); padding:7
 
 <!-- MOBILE MENU -->
 <div id="mobile-menu">
-  <button class="nav-link" onclick="scrollTo('home')">Home</button>
-  <button class="nav-link" onclick="scrollTo('about')">About</button>
-  <button class="nav-link" onclick="scrollTo('services')">Services</button>
-  <button class="nav-link" onclick="scrollTo('projects')">Projects</button>
-  <button class="nav-link" onclick="scrollTo('contact')">Contact</button>
+  <button class="nav-link" onclick="scrollToSection('home')">Home</button>
+  <button class="nav-link" onclick="scrollToSection('about')">About</button>
+  <button class="nav-link" onclick="scrollToSection('services')">Services</button>
+  <button class="nav-link" onclick="scrollToSection('projects')">Projects</button>
+  <button class="nav-link" onclick="scrollToSection('contact')">Contact</button>
 </div>
 
 <!-- HERO -->
@@ -384,11 +384,11 @@ footer { background:var(--charcoal); border-top:1px solid var(--iron); padding:7
     <h1 class="hero-h1">Building Your<span>Dream Projects</span></h1>
     <p class="hero-sub">Quality Construction <em>|</em> Trusted Service <em>|</em> On Time</p>
     <div class="hero-btns">
-      <button class="btn-primary" onclick="scrollTo('projects')">
+      <button class="btn-primary" onclick="scrollToSection('projects')">
         View Projects
         <svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2.5 7.5h10M9 4l3.5 3.5L9 11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
-      <button class="btn-outline" onclick="scrollTo('contact')">Get A Quote</button>
+      <button class="btn-outline" onclick="scrollToSection('contact')">Get A Quote</button>
     </div>
   </div>
   <div class="hero-stats">
@@ -651,11 +651,11 @@ footer { background:var(--charcoal); border-top:1px solid var(--iron); padding:7
       <div>
         <div class="footer-col-ttl">Quick Links</div>
         <ul class="footer-links">
-          <li><span class="footer-lnk" onclick="scrollTo('home')">Home</span></li>
-          <li><span class="footer-lnk" onclick="scrollTo('about')">About</span></li>
-          <li><span class="footer-lnk" onclick="scrollTo('services')">Services</span></li>
-          <li><span class="footer-lnk" onclick="scrollTo('projects')">Projects</span></li>
-          <li><span class="footer-lnk" onclick="scrollTo('contact')">Contact</span></li>
+          <li><span class="footer-lnk" onclick="scrollToSection('home')">Home</span></li>
+          <li><span class="footer-lnk" onclick="scrollToSection('about')">About</span></li>
+          <li><span class="footer-lnk" onclick="scrollToSection('services')">Services</span></li>
+          <li><span class="footer-lnk" onclick="scrollToSection('projects')">Projects</span></li>
+          <li><span class="footer-lnk" onclick="scrollToSection('contact')">Contact</span></li>
         </ul>
       </div>
       <div>
@@ -703,7 +703,7 @@ window.addEventListener('load', () => {
 });
 
 // Scroll utilities
-function scrollTo(id) {
+function scrollToSection(id) {
   document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
   closeMenu();
   setActive(id);
